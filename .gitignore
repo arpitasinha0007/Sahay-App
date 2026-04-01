@@ -1,0 +1,575 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+############################
+# General
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key
+google-services.json
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+**/build/
+gradle-app.setting
+
+############################
+# Android Studio / IntelliJ
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+############################
+# Kotlin
+############################
+*.class
+kotlin-daemon.*
+.kotlin/
+
+############################
+# APK / AAB Outputs
+############################
+*.apk
+*.aab
+
+############################
+# Native build
+############################
+obj/
+*.so
+
+############################
+# ML / AI Artifacts
+############################
+# Datasets
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+
+# Models & weights (training artifacts)
+models/
+checkpoints/
+weights/
+runs/
+wandb/
+mlruns/
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+############################
+# General
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key
+google-services.json
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+**/build/
+gradle-app.setting
+
+############################
+# Android Studio / IntelliJ
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+############################
+# Kotlin
+############################
+*.class
+kotlin-daemon.*
+.kotlin/
+
+############################
+# APK / AAB Outputs
+############################
+*.apk
+*.aab
+
+############################
+# Native build
+############################
+obj/
+*.so
+
+############################
+# ML / AI Artifacts
+############################
+# Datasets
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+
+# Models & weights (training artifacts)
+models/
+checkpoints/
+weights/
+runs/
+wandb/
+mlruns/
+
+# Model files (usually large)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
+
+# TensorFlow Lite (ignore if generated)
+*.tflite
+
+############################
+# Python (if used for training scripts)
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+############################
+# Logs / Debug
+############################
+logs/
+crashlytics/
+firebase-debug.log
+
+############################
+# Testing / Coverage
+############################
+coverage/
+test-output/
+
+############################
+# Misc
+############################
+tmp/
+out/
+.cache/
+
+
+/build
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Build artifacts (if any)
+dist/
+build/
+
+
+############################
+# General
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key
+google-services.json
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+**/build/
+gradle-app.setting
+
+############################
+# Android Studio / IntelliJ
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+############################
+# Kotlin
+############################
+*.class
+kotlin-daemon.*
+.kotlin/
+
+############################
+# APK / AAB Outputs
+############################
+*.apk
+*.aab
+
+############################
+# Native build
+############################
+obj/
+*.so
+
+############################
+# ML / AI Artifacts
+############################
+# Datasets
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+
+# Models & weights (training artifacts)
+models/
+checkpoints/
+weights/
+runs/
+wandb/
+mlruns/
+
+# Model files (usually large)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
+
+# TensorFlow Lite (ignore if generated)
+*.tflite
+
+############################
+# Python (if used for training scripts)
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+############################
+# Logs / Debug
+############################
+logs/
+crashlytics/
+firebase-debug.log
+
+############################
+# Testing / Coverage
+############################
+coverage/
+test-output/
+
+############################
+# Misc
+############################
+tmp/
+out/
+.cache/
+# Model files (usually large)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
+
+# TensorFlow Lite (ignore if generated)
+*.tflite
+
+############################
+# Python (if used for training scripts)
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+############################
+# Logs / Debug
+############################
+logs/
+crashlytics/
+firebase-debug.log
+
+############################
+# Testing / Coverage
+############################
+coverage/
+test-output/
+
+############################
+# Misc
+############################
+tmp/
+out/
+.cache/
+
+
+/build
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Build artifacts (if any)
+dist/
+build/
+
+
+############################
+# General
+############################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+local.properties
+*.keystore
+*.jks
+*.pem
+*.key
+google-services.json
+
+############################
+# Gradle
+############################
+.gradle/
+build/
+**/build/
+gradle-app.setting
+
+############################
+# Android Studio / IntelliJ
+############################
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+
+############################
+# Kotlin
+############################
+*.class
+kotlin-daemon.*
+.kotlin/
+
+############################
+# APK / AAB Outputs
+############################
+*.apk
+*.aab
+
+############################
+# Native build
+############################
+obj/
+*.so
+
+############################
+# ML / AI Artifacts
+############################
+# Datasets
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+
+# Models & weights (training artifacts)
+models/
+checkpoints/
+weights/
+runs/
+wandb/
+mlruns/
+
+# Model files (usually large)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.ckpt
+
+# TensorFlow Lite (ignore if generated)
+*.tflite
+
+############################
+# Python (if used for training scripts)
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+
+############################
+# Logs / Debug
+############################
+logs/
+crashlytics/
+firebase-debug.log
+
+############################
+# Testing / Coverage
+############################
+coverage/
+test-output/
+
+############################
+# Misc
+############################
+tmp/
+out/
+.cache/
